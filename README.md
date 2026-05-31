@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Riya Juthani 👋
 
-<!--
-**riyajuthani/riyajuthani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**QA Engineer & SDET** based in Pune, India
 
-Here are some ideas to get you started:
+I break software before users do — 4+ years of experience ensuring quality across enterprise web applications through manual testing, automation, and API validation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tech stack
+- **Automation:** Selenium WebDriver (C#/.NET), Playwright
+- **API Testing:** Postman, SOAP UI, RESTful APIs
+- **Performance:** JMeter, Load Testing
+- **Tools:** JIRA, Git, Azure DevOps
+- **Languages:** C#, Java, SQL
+
+## 📊 By the numbers
+- 300+ manual test cases designed and maintained
+- 70% regression suite automated (Selenium/C#)
+- 30% reduction in production defects
+- 200+ defects tracked and resolved via JIRA
+
+## 🌱 Currently learning
+Playwright (TypeScript) — building test suites for modern web apps
+
+## 📫 Let's connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-RJuthani-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/RJuthani)
